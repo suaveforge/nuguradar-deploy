@@ -74,6 +74,8 @@ Disallow: /tracks/qid-q19626731/170205-cl/
 Disallow: /tracks/qid-q19626731/run/
 Disallow: /tracks/qid-q131689681/drop-that/
 Disallow: /tracks/qid-q131689681/open-your-eyes/
+Disallow: /tracks/qid-q131689681/mr/
+Disallow: /tracks/qid-q131689681/track-67cy7ked67cy7ked/
 Disallow: /tracks/qid-q27019538/i-am-not-alone/
 Disallow: /tracks/qid-q27019538/touch/
 Disallow: /tracks/qid-q135668928/redred/
