@@ -56,6 +56,7 @@ Disallow: /tracks/qid-q18381082/weird/
 Disallow: /tracks/qid-q18381082/time-for-me/
 Disallow: /tracks/qid-q18381082/accio/
 Disallow: /tracks/qid-q125100381/love-sign/
+Disallow: /tracks/qid-q125100381/make-a-wish/
 Disallow: /tracks/qid-q282104/biiig/
 Disallow: /tracks/qid-q115946428/infection/
 Disallow: /tracks/qid-q25056945/go/
@@ -130,6 +131,7 @@ Disallow: /tracks/qid-q112074413/rebels/
 Disallow: /tracks/qid-q112074413/track-7jew7jwg7is47y-sicjmgyvmhjvntldog54p/
 Disallow: /tracks/qid-q109375061/looks-can-kill/
 Disallow: /tracks/qid-q127162707/dumb-hot/
+Disallow: /tracks/qid-q127162707/iwaly/
 Disallow: /tracks/qid-q127162707/kissing-you/
 Disallow: /tracks/qid-q127162707/r-i-p/
 Disallow: /tracks/qid-q127162707/supercrush/
@@ -142,6 +144,7 @@ Disallow: /tracks/qid-q131722593/kickdoongs/
 Disallow: /tracks/qid-q131722593/puzzle-piece/
 Disallow: /tracks/qid-q132526762/candy-pink-magic-hole-flip-phone/
 Disallow: /tracks/qid-q132526762/pop-off-pop-off/
+Disallow: /tracks/qid-q118314702/greedy/
 Disallow: /tracks/qid-q23022478/track-7j206rg0ioyasoumroydmcdqv4jsnbtsl4jrgpgg/
 Disallow: /tracks/qid-q23022478/first-time-back-then/
 Disallow: /tracks/qid-q13580493/track-7jeq64207j2yioupmeyqvq/
