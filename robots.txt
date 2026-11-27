@@ -28,6 +28,7 @@ Disallow: /tracks/qid-q125200744/wyd/
 Disallow: /tracks/qid-q58376491/that-season-you-were-in/
 Disallow: /tracks/qid-q58376491/farewell-again/
 Disallow: /tracks/qid-q58376491/spring-rain/
+Disallow: /tracks/qid-q100877982/kiss-n-tell-english-ver/
 Disallow: /tracks/qid-q100877982/love-riot/
 Disallow: /tracks/qid-q117435403/100/
 Disallow: /tracks/qid-q18381188/cheers-to-me/
@@ -110,6 +111,7 @@ Disallow: /tracks/qid-q131746784/intro-iconic-heart-dance-break-2026-mama-ver/
 Disallow: /tracks/qid-q131746784/moonride/
 Disallow: /tracks/qid-q131746784/next-chapter/
 Disallow: /tracks/qid-q131746784/rise-and-shine-upper-east-siders-its-officially-fall/
+Disallow: /tracks/qid-q124518472/crack/
 Disallow: /tracks/qid-q124518472/sunflower/
 Disallow: /tracks/qid-q124518472/telescope/
 Disallow: /tracks/qid-q124518472/unhero/
@@ -147,6 +149,7 @@ Disallow: /tracks/qid-q132526762/pop-off-pop-off/
 Disallow: /tracks/qid-q118314702/greedy/
 Disallow: /tracks/qid-q23022478/track-7j206rg0ioyasoumroydmcdqv4jsnbtsl4jrgpgg/
 Disallow: /tracks/qid-q23022478/first-time-back-then/
+Disallow: /tracks/qid-q137734516/stupid/
 Disallow: /tracks/qid-q13580493/track-7jeq64207j2yioupmeyqvq/
 Disallow: /tracks/qid-q111381707/made-my-night/
 Disallow: /tracks/qid-q107005985/doshite-kr-ver/
@@ -184,6 +187,7 @@ Disallow: /tracks/qid-q123865358/saucin/
 Disallow: /tracks/qid-q123865358/upgrade/
 Disallow: /tracks/qid-q498385/remember/
 Disallow: /tracks/qid-q498385/track-7j207kec64ky7ja47kec64kyic0g64kyiouvjouk/
+Disallow: /tracks/qid-q109307762/n-mixx/
 Disallow: /tracks/qid-q225105/est-the-best-album/
 Disallow: /tracks/qid-q19794854/track-66-47jme7isx7j287kea64-e/
 Disallow: /tracks/qid-q60528927/say-yes/
@@ -238,6 +242,8 @@ Disallow: /tracks/qid-q15979639/song-for-you/
 Disallow: /tracks/qid-q15979639/sunburst/
 Disallow: /tracks/qid-q15979639/surfin/
 Disallow: /tracks/qid-q15979639/the-sun/
+Disallow: /tracks/qid-q15979639/unspecial/
+Disallow: /tracks/qid-q15979639/waking-up-the-city/
 Disallow: /tracks/qid-q15979639/winds-of-time/
 Disallow: /tracks/qid-q60550265/angel-bite/
 Disallow: /tracks/qid-q60550265/fxxking-star/
