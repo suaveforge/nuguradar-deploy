@@ -198,6 +198,7 @@ Disallow: /tracks/qid-q23936742/track-6rkb7j-b7j20/
 Disallow: /tracks/qid-q60994549/to-you/
 Disallow: /tracks/qid-q98096705/truth-or-dare/
 Disallow: /tracks/qid-q119025962/flame-feat-milet/
+Disallow: /tracks/qid-q119025962/lowkey/
 Disallow: /tracks/qid-q119025962/rewind/
 Disallow: /tracks/qid-q119025962/star-trace/
 Disallow: /tracks/qid-q119025962/the-answer-is-yes/
@@ -236,6 +237,7 @@ Disallow: /tracks/qid-q15979639/i-spy/
 Disallow: /tracks/qid-q15979639/iconic-heart/
 Disallow: /tracks/qid-q15979639/iconic-heart-korean-ver/
 Disallow: /tracks/qid-q15979639/insomnia/
+Disallow: /tracks/qid-q15979639/lowkey/
 Disallow: /tracks/qid-q15979639/make-it-hot/
 Disallow: /tracks/qid-q15979639/pedazos/
 Disallow: /tracks/qid-q15979639/song-for-you/
