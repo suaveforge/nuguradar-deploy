@@ -118,6 +118,7 @@ Disallow: /tracks/qid-q124518472/unhero/
 Disallow: /tracks/qid-q124518472/gravity/
 Disallow: /tracks/qid-q124518472/boy/
 Disallow: /tracks/qid-q124518472/smile/
+Disallow: /tracks/qid-q269595/pages-from/
 Disallow: /tracks/qid-q65053641/got-it/
 Disallow: /tracks/qid-q51885404/i-like-you/
 Disallow: /tracks/qid-q51885404/lips-together-feat-miyeon/
@@ -147,6 +148,7 @@ Disallow: /tracks/qid-q131722593/puzzle-piece/
 Disallow: /tracks/qid-q132526762/candy-pink-magic-hole-flip-phone/
 Disallow: /tracks/qid-q132526762/pop-off-pop-off/
 Disallow: /tracks/qid-q118314702/greedy/
+Disallow: /tracks/qid-q118314702/s-time/
 Disallow: /tracks/qid-q23022478/track-7j206rg0ioyasoumroydmcdqv4jsnbtsl4jrgpgg/
 Disallow: /tracks/qid-q23022478/first-time-back-then/
 Disallow: /tracks/qid-q137734516/stupid/
@@ -216,10 +218,13 @@ Disallow: /tracks/qid-q60588154/you/
 Disallow: /tracks/qid-q269836/make-it-hot/
 Disallow: /tracks/qid-q482620/kiss-me-like-that/
 Disallow: /tracks/qid-q108865419/bye-bye-bye/
+Disallow: /tracks/qid-q7335169/track-pz8_pya_pz8_pw/
 Disallow: /tracks/qid-q7335169/blue-sky/
 Disallow: /tracks/qid-q7335169/v10/
 Disallow: /tracks/qid-q66710876/we-do/
+Disallow: /tracks/qid-q307368/come-over-stage-performance-full-cam/
 Disallow: /tracks/qid-q307368/don/
+Disallow: /tracks/qid-q307368/everglow-stage-performance-full-cam/
 Disallow: /tracks/qid-q110920753/no-fear-feat-punchnello/
 Disallow: /tracks/qid-q111745890/die-another-day/
 Disallow: /tracks/qid-q118977203/that/
@@ -247,6 +252,7 @@ Disallow: /tracks/qid-q15979639/the-sun/
 Disallow: /tracks/qid-q15979639/unspecial/
 Disallow: /tracks/qid-q15979639/waking-up-the-city/
 Disallow: /tracks/qid-q15979639/winds-of-time/
+Disallow: /tracks/qid-q15979639/orchestra-ver/
 Disallow: /tracks/qid-q60550265/angel-bite/
 Disallow: /tracks/qid-q60550265/fxxking-star/
 Disallow: /tracks/qid-q61057550/danger/
