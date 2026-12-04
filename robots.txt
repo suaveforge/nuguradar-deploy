@@ -59,6 +59,7 @@ Disallow: /tracks/qid-q18381082/accio/
 Disallow: /tracks/qid-q125100381/love-sign/
 Disallow: /tracks/qid-q125100381/make-a-wish/
 Disallow: /tracks/qid-q282104/biiig/
+Disallow: /tracks/qid-q282104/giiirip/
 Disallow: /tracks/qid-q115946428/infection/
 Disallow: /tracks/qid-q25056945/go/
 Disallow: /tracks/qid-q25056945/me-and-my/
