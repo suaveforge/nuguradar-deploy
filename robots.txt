@@ -37,11 +37,13 @@ Disallow: /tracks/qid-q16097465/track-64u17kcv64si/
 Disallow: /tracks/qid-q16097465/track-64-m66as6rogioupjoumroqzoa/
 Disallow: /tracks/qid-q16097465/track-66mu7jwe66as/
 Disallow: /tracks/qid-q123458788/king/
+Disallow: /tracks/qid-q123458788/sorry-not-sorry/
 Disallow: /tracks/qid-q73795501/say-my-name/
 Disallow: /tracks/qid-q125200754/if-i-die-tomorrow/
 Disallow: /tracks/qid-q59793088/drip/
 Disallow: /tracks/qid-q59793088/drip-i-n-ver/
 Disallow: /tracks/qid-q59793088/enough/
+Disallow: /tracks/qid-q59793088/nothing-left/
 Disallow: /tracks/qid-q59793088/up/
 Disallow: /tracks/qid-q59793088/up-h4rdy-ver/
 Disallow: /tracks/qid-q59793088/up-i-hate-models-ver/
@@ -50,6 +52,7 @@ Disallow: /tracks/qid-q59793088/up-r3hab-ver/
 Disallow: /tracks/qid-q59793088/up-spray-ver/
 Disallow: /tracks/qid-q59793088/thank-u/
 Disallow: /tracks/qid-q483751/d-day/
+Disallow: /tracks/qid-q135904079/daybreak/
 Disallow: /tracks/qid-q135904079/replay/
 Disallow: /tracks/qid-q115967938/deserve/
 Disallow: /tracks/qid-q115967938/s/
@@ -101,6 +104,7 @@ Disallow: /tracks/qid-q99479445/checkmate/
 Disallow: /tracks/qid-q99479445/i-want-you/
 Disallow: /tracks/qid-q140373975/touch/
 Disallow: /tracks/qid-q494717/song-for-you/
+Disallow: /tracks/qid-q494717/waking-up-the-city/
 Disallow: /tracks/qid-q41398331/vitamin-me/
 Disallow: /tracks/qid-q497325/s-day/
 Disallow: /tracks/qid-q65053711/good-afternoon/
@@ -109,6 +113,7 @@ Disallow: /tracks/qid-q20153/generation-hrs/
 Disallow: /tracks/qid-q20153/wish-to-wish/
 Disallow: /tracks/qid-q131746784/intro-15-love-dance-break-2026-mma-ver/
 Disallow: /tracks/qid-q131746784/intro-iconic-heart-dance-break-2026-mama-ver/
+Disallow: /tracks/qid-q131746784/intro-rude-dance-break-2026-sbs-ver/
 Disallow: /tracks/qid-q131746784/moonride/
 Disallow: /tracks/qid-q131746784/next-chapter/
 Disallow: /tracks/qid-q131746784/rise-and-shine-upper-east-siders-its-officially-fall/
@@ -116,6 +121,7 @@ Disallow: /tracks/qid-q124518472/crack/
 Disallow: /tracks/qid-q124518472/sunflower/
 Disallow: /tracks/qid-q124518472/telescope/
 Disallow: /tracks/qid-q124518472/unhero/
+Disallow: /tracks/qid-q124518472/what-if-you/
 Disallow: /tracks/qid-q124518472/gravity/
 Disallow: /tracks/qid-q124518472/boy/
 Disallow: /tracks/qid-q124518472/smile/
@@ -126,14 +132,23 @@ Disallow: /tracks/qid-q51885404/lips-together-feat-miyeon/
 Disallow: /tracks/qid-q51885404/stay/
 Disallow: /tracks/qid-q51885404/to-the-moon/
 Disallow: /tracks/qid-q51885404/narr-84/
+Disallow: /tracks/qid-q51885404/narr-akira-kawashima/
+Disallow: /tracks/qid-q109256946/track-koyvhoydtoy5ooumsck/
 Disallow: /tracks/qid-q109256946/j/
+Disallow: /tracks/qid-q122179261/polaroid/
 Disallow: /tracks/qid-q122179261/you/
 Disallow: /tracks/qid-q112074413/anti-hero/
 Disallow: /tracks/qid-q112074413/back-2-the-future/
 Disallow: /tracks/qid-q112074413/dream-residue/
 Disallow: /tracks/qid-q112074413/rebels/
 Disallow: /tracks/qid-q112074413/track-7jew7jwg7is47y-sicjmgyvmhjvntldog54p/
+Disallow: /tracks/qid-q109375061/bang-bang/
+Disallow: /tracks/qid-q109375061/girls-girls-girls/
 Disallow: /tracks/qid-q109375061/looks-can-kill/
+Disallow: /tracks/qid-q109375061/love-dive/
+Disallow: /tracks/qid-q109375061/rebel-heart/
+Disallow: /tracks/qid-q109375061/renegade/
+Disallow: /tracks/qid-q109375061/xoxz/
 Disallow: /tracks/qid-q127162707/dumb-hot/
 Disallow: /tracks/qid-q127162707/iwaly/
 Disallow: /tracks/qid-q127162707/kissing-you/
@@ -160,6 +175,7 @@ Disallow: /tracks/qid-q114771282/he-ain/
 Disallow: /tracks/qid-q114771282/highway-to-heaven/
 Disallow: /tracks/qid-q114771282/love-wins/
 Disallow: /tracks/qid-q114771282/welcome-to-my-sodom/
+Disallow: /tracks/qid-q114771282/my-ocean/
 Disallow: /tracks/qid-q114771282/never-again/
 Disallow: /tracks/qid-q114771282/scandalous-love-song/
 Disallow: /tracks/qid-q114771282/thursday-3a-m/
@@ -168,6 +184,7 @@ Disallow: /tracks/qid-q114771282/i-ain/
 Disallow: /tracks/qid-q114771282/outside-of-eden/
 Disallow: /tracks/qid-q119521803/to-the-moon/
 Disallow: /tracks/qid-q17278068/4-flowers/
+Disallow: /tracks/qid-q17278068/track-6rko7jq47j20ioyypoupta/
 Disallow: /tracks/qid-q17278068/20-harmonica/
 Disallow: /tracks/qid-q60161874/track-6re466a8/
 Disallow: /tracks/qid-q499183/emptiness/
@@ -194,6 +211,7 @@ Disallow: /tracks/qid-q109307762/n-mixx/
 Disallow: /tracks/qid-q225105/est-the-best-album/
 Disallow: /tracks/qid-q19794854/track-66-47jme7isx7j287kea64-e/
 Disallow: /tracks/qid-q60528927/say-yes/
+Disallow: /tracks/qid-q140681359/intro-squeezy-aaa-2026-ver/
 Disallow: /tracks/qid-q140681359/squeezy/
 Disallow: /tracks/qid-q101529383/blow-up/
 Disallow: /tracks/qid-q101529383/momentum/
@@ -221,6 +239,7 @@ Disallow: /tracks/qid-q482620/kiss-me-like-that/
 Disallow: /tracks/qid-q108865419/bye-bye-bye/
 Disallow: /tracks/qid-q7335169/track-pz8_pya_pz8_pw/
 Disallow: /tracks/qid-q7335169/blue-sky/
+Disallow: /tracks/qid-q7335169/face-check/
 Disallow: /tracks/qid-q7335169/v10/
 Disallow: /tracks/qid-q66710876/we-do/
 Disallow: /tracks/qid-q307368/come-over-stage-performance-full-cam/
@@ -260,7 +279,10 @@ Disallow: /tracks/qid-q61057550/danger/
 Disallow: /tracks/qid-q61057550/shock/
 Disallow: /tracks/qid-q115099831/andless/
 Disallow: /tracks/qid-q115099831/diablo/
+Disallow: /tracks/qid-q115099831/dream-drip/
 Disallow: /tracks/qid-q115099831/i-want-you-to-know/
+Disallow: /tracks/qid-q115099831/lit-pop/
+Disallow: /tracks/qid-q115099831/track-6rmo6rogioyltuyngcdslyrslyq/
 Disallow: /tracks/qid-q28418030/count-down/
 Disallow: /tracks/qid-q141030335/grls/
 Disallow: /tracks/qid-q141030335/sun-kiss/
@@ -279,6 +301,7 @@ Disallow: /tracks/qid-q57584225/track-7jye6rg47iqk/
 Disallow: /tracks/qid-q119600781/fade/
 Disallow: /tracks/qid-q97191757/9-to-6/
 Disallow: /tracks/qid-q476119/why-so-lonely/
+Disallow: /tracks/qid-q94615987/strange/
 Disallow: /tracks/qid-q94615987/summer/
 Disallow: /tracks/qid-q94615987/voodoo-doll/
 Disallow: /tracks/qid-q117354566/girls-on-fire/
